@@ -13,7 +13,7 @@ source:
   sha256: b2b6c81c44f8537b7ca092572e5018a37e0c64efb4729f4f62aaac17575cba71
 
 build:
-  number: 0
+  number: 1
   python:
     entry_points:
       - wandb=wandb.cli.cli:cli
