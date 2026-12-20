@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: wandb
-  version: "0.31.3"
+  version: "0.32.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://github.com/wandb/wandb/archive/v${{ version }}.tar.gz
-  sha256: b2b6c81c44f8537b7ca092572e5018a37e0c64efb4729f4f62aaac17575cba71
+  sha256: 2c670603c6888e4b4f2c6e1074c9dac8e761cb854899865dd9bfeff749337118
 
 build:
   number: 1
